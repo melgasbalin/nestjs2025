@@ -1,0 +1,6 @@
+# Ignorar dependencias, ya que se instalarán dentro del contenedor
+node_modules
+
+# Ignorar artefactos de compilación y logs
+dist
+npm-debug.log
